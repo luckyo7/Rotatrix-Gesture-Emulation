@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager build output
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Claude Code / local agent state
+.claude/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local runtime config (copy config.example.json -> config.json and edit)
+config.json

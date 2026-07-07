@@ -1,0 +1,17 @@
+{
+  "url": "ws://127.0.0.1:6607",
+  "clientName": "macOS Trackpad Emulator",
+  "tags": ["app.macos", "client.trackpad-emulator"],
+
+  "panXAxis": "vx",
+  "panYAxis": "vy",
+
+  "panGain": 900.0,
+  "deadzone": 0.0002,
+
+  "invertPanX": false,
+  "invertPanY": true,
+
+  "heartbeatInterval": 1.5,
+  "reconnectDelay": 2.0
+}
